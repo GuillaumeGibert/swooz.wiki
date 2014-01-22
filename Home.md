@@ -11,7 +11,9 @@ SWoOZ projects :
     * [FaceLab](https://github.com/GuillaumeGibert/swooz/wiki/tracking#FaceLab)
     * [FaceShift](https://github.com/GuillaumeGibert/swooz/wiki/tracking#FaceShift)
     * [Forest](https://github.com/GuillaumeGibert/swooz/wiki/tracking#Forest)
- * teleoperation
+ * [Teleoperation](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation)
+    * [icub](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation#icub)
+    * [nao](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation#nao)
  * avatar
  * audio
 
