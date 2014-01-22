@@ -1,6 +1,6 @@
 ...
 
-### Emicp head
+### EMCIP 
 ...
 
 ### FaceLab
@@ -9,7 +9,7 @@
 ### FaceShift
 ...
 
-### Head forest
+### Forest
 ...
 
 
