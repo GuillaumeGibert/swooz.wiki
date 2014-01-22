@@ -1,0 +1,16 @@
+
+
+### OPENNI
+...
+
+### CUDA TOOLKIT
+...
+
+### YARP
+...
+
+### ICUB
+...
+
+### NAO
+...
