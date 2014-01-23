@@ -1,13 +1,12 @@
-
 ...
 
 
-Avatar creation from depth captor (Kinect/Xtion)
-------------------------------------------------
+Creation
+--------
 
 ...
 
-Avatar morphing
----------------
+Morphing
+--------
 
 ...
