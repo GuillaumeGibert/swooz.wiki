@@ -21,7 +21,7 @@ SWoOZ projects :
     * [Morphing] (https://github.com/GuillaumeGibert/swooz/wiki/avatar#morphing)
  * audio
 
-Build projets :
+Build projects :
 ---------------
 
 SWoOZ platform uses batch scripts for building the projects on Windows, see the [scripts readme](https://github.com/GuillaumeGibert/swooz/blob/master/scripts/README_SCRIPTS.md).
