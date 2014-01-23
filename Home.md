@@ -5,7 +5,9 @@ Welcome to the swooz wiki!
 SWoOZ projects :
 ----------------
 
- * toolkit
+ * [Toolkit](https://github.com/GuillaumeGibert/swooz/wiki/toolkit)
+    * [Dimenco display](https://github.com/GuillaumeGibert/swooz/wiki/toolkit#dimenco)
+    * [Tools](https://github.com/GuillaumeGibert/swooz/wiki/toolkit#tools)
  * [Tracking](https://github.com/GuillaumeGibert/swooz/wiki/tracking)
     * [EMICP](https://github.com/GuillaumeGibert/swooz/wiki/tracking#EMICP)
     * [FaceLab](https://github.com/GuillaumeGibert/swooz/wiki/tracking#FaceLab)
