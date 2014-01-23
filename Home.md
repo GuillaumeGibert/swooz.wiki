@@ -15,7 +15,7 @@ SWoOZ projects :
     * [FaceShift](https://github.com/GuillaumeGibert/swooz/wiki/tracking#FaceShift)
     * [Forest](https://github.com/GuillaumeGibert/swooz/wiki/tracking#Forest)
 
-![](http://uppix.net/QqD96os.png)
+![](http://uppix.net/GuA0bAs.jpg)
 
  * [Teleoperation](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation)
     * [icub](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation#icub)
