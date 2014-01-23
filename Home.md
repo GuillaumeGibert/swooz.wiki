@@ -14,6 +14,8 @@ SWoOZ projects :
  * [Teleoperation](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation)
     * [icub](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation#icub)
     * [nao](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation#nao)
- * avatar
+ * [Avatar](https://github.com/GuillaumeGibert/swooz/wiki/avatar)
+    * [Creation] (https://github.com/GuillaumeGibert/swooz/wiki/avatar#creation)
+    * [Morphing] (https://github.com/GuillaumeGibert/swooz/wiki/avatar#morphing)
  * audio
 
