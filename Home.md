@@ -1,4 +1,3 @@
-
 SWoOZ projects :
 ----------------
 
@@ -25,6 +24,6 @@ SWoOZ projects :
 Build projets :
 ---------------
 
-SWoOZ platform uses batch scripts for building the projects, see the [scripts readme](https://github.com/GuillaumeGibert/swooz/blob/master/scripts/README_SCRIPTS.md).
+SWoOZ platform uses batch scripts for building the projects on Windows, see the [scripts readme](https://github.com/GuillaumeGibert/swooz/blob/master/scripts/README_SCRIPTS.md).
 
 
