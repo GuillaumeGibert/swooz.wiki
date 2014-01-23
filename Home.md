@@ -1,6 +1,3 @@
-Welcome to the swooz wiki!
-
-...
 
 SWoOZ projects :
 ----------------
@@ -24,4 +21,10 @@ SWoOZ projects :
     * [Creation] (https://github.com/GuillaumeGibert/swooz/wiki/avatar#creation)
     * [Morphing] (https://github.com/GuillaumeGibert/swooz/wiki/avatar#morphing)
  * audio
+
+Build projets :
+---------------
+
+SWoOZ platform uses batch scripts for building the projects, see the [scripts readme](https://github.com/GuillaumeGibert/swooz/blob/master/scripts/README_SCRIPTS.md).
+
 
