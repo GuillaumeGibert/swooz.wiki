@@ -10,10 +10,13 @@ SWoOZ projects :
     * [Development tools](https://github.com/GuillaumeGibert/swooz/wiki/toolkit#tools)
     * [Devices interfaces](https://github.com/GuillaumeGibert/swooz/wiki/toolkit#devices)
  * [Tracking](https://github.com/GuillaumeGibert/swooz/wiki/tracking)
-    * [EMICP](https://github.com/GuillaumeGibert/swooz/wiki/tracking#EMICP)
+    * [EMICP](https://github.com/GuillaumeGibert/swooz/wiki/tracking#EMICP)   
     * [FaceLab](https://github.com/GuillaumeGibert/swooz/wiki/tracking#FaceLab)
     * [FaceShift](https://github.com/GuillaumeGibert/swooz/wiki/tracking#FaceShift)
     * [Forest](https://github.com/GuillaumeGibert/swooz/wiki/tracking#Forest)
+
+![](http://uppix.net/QqD96os.png)
+
  * [Teleoperation](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation)
     * [icub](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation#icub)
     * [nao](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation#nao)
