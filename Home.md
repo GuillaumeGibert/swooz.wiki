@@ -6,8 +6,9 @@ SWoOZ projects :
 ----------------
 
  * [Toolkit](https://github.com/GuillaumeGibert/swooz/wiki/toolkit)
-    * [Dimenco display](https://github.com/GuillaumeGibert/swooz/wiki/toolkit#dimenco)
-    * [Tools](https://github.com/GuillaumeGibert/swooz/wiki/toolkit#tools)
+    * [Dimenco 3D display](https://github.com/GuillaumeGibert/swooz/wiki/toolkit#dimenco)
+    * [Development tools](https://github.com/GuillaumeGibert/swooz/wiki/toolkit#tools)
+    * [Devices interfaces](https://github.com/GuillaumeGibert/swooz/wiki/toolkit#devices)
  * [Tracking](https://github.com/GuillaumeGibert/swooz/wiki/tracking)
     * [EMICP](https://github.com/GuillaumeGibert/swooz/wiki/tracking#EMICP)
     * [FaceLab](https://github.com/GuillaumeGibert/swooz/wiki/tracking#FaceLab)
