@@ -23,7 +23,6 @@ int main()
 	}
 	
 	char key = ' ';
-	cv::Mat bgrImage;
 	
 	// set the display loop
 	while(key != 'q')
