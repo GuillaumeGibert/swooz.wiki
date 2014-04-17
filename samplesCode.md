@@ -3,7 +3,7 @@
 * Simple kinect interface
 
 
-````
+````C++
 #include <iostream>
 #include "devices/rgbd/SWKinect.h"
 
