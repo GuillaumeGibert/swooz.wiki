@@ -2,7 +2,7 @@ The section regroups some functionalities used in the whole SWoOZ project :
 
 ### devices
 
-* Kinect/Xtion : sample code
+* Kinect/Xtion : [sample code](https://github.com/GuillaumeGibert/swooz/wiki/samplesCode#kinect)
 * Tobii        : sample code
 * FaceLab      : sample code
 * Fastrak      : sample code
