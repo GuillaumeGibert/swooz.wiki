@@ -1,4 +1,3 @@
-
 Modules:
 --------
 
@@ -11,8 +10,6 @@ Modules:
     * [FaceLab](https://github.com/GuillaumeGibert/swooz/wiki/tracking#facelab)
     * [FaceShift](https://github.com/GuillaumeGibert/swooz/wiki/tracking#faceshift)
     * [Forest](https://github.com/GuillaumeGibert/swooz/wiki/tracking#forest)
-
-![](http://uppix.net/GuA0bAs.jpg) ![](http://uppix.net/CKLxdcs.jpg)
 
  * [Teleoperation](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation)
     * [icub](https://github.com/GuillaumeGibert/swooz/wiki/teleoperation#icub)
