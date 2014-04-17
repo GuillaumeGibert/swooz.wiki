@@ -46,3 +46,68 @@ int main()
 * Threaded kinect interface
 
 ...
+
+
+### data recorder/loader
+
+* Kinect data recorder : this program will use boost mapped file for recording kinect data in real time.
+
+````C++
+#include <iostream>
+#include <time.h>
+#include "devices/rgbd/SWKinect.h"
+#include "devices/rgbd/SWSaveKinectData.h"
+
+int main()
+{
+	SWKinect kinectDevice;
+	
+	// init the kinect device
+	if(kinectDevice.init() == -1)
+	{
+		std::cerr << "Error initializing kinect device. " << std::endl;
+		return -1;
+	}
+	
+	std::string path("./kinect/data_");
+	double maxLength = 60.0; // maximum length of the saving
+	double maxSize   = 20.0; // maximum size in Go
+	double fps		 = 30.0; // fps
+	
+	SWSaveKinectData dataSaver(path, maxLength, maxSize);
+	
+	bool saveVideoData = true;
+	bool saveCloudData = true;	
+	dataSaver.start(saveVideoData, saveCloudData);
+	
+	char key = ' ';	
+	while(key != 'q')
+	{
+		clock_t time = clock();
+	
+		// grab new kinect frame
+		kinectDevice.grab();
+
+		// save current kinect frame
+		dataSaver.save(kinectDevice.bgrImage, kinectDevice.cloudMap);		
+		
+		// check time
+		double elapsedTime = static_cast<double>((clock() - time) / CLOCKS_PER_SEC); 
+		
+		// wait for key events
+		if(elapsedTime < 1000.0 / fps)
+		{
+			key = waitKey(1000.0 / fps - elapsedTime);
+		}
+		else
+		{
+			key = waitKey(5);
+		}				
+	}
+
+	// stop the saving and create the data files 
+	dataSaver.stop();
+		
+	return 0;
+}
+````
