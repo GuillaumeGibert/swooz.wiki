@@ -1,4 +1,3 @@
-![http://swooz.free.fr/](http://uppix.net/E8C3ed.bmp)
 
 Modules:
 --------
