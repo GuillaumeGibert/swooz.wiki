@@ -1,4 +1,3 @@
-
 ### Creation
 
 The command swooz-createAvatar.cmd will launch the avatar creation module, this program used kinect/xtion data for creating a mesh of the user's face.
@@ -12,3 +11,5 @@ Somes results : [avatars](https://sketchfab.com/akado/recent)
 ### Morphing
 
 ...
+
+![](http://uppix.net/kgWN89l.jpg)
