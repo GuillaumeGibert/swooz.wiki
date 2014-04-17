@@ -50,7 +50,7 @@ int main()
 
 ### data recorder/loader
 
-* Kinect data recorder : this program will use boost mapped file for recording kinect data in real time.
+* Kinect data recorder : this program will use boost mapped file for recording kinect/xtion data in real time.
 
 ````C++
 #include <iostream>
