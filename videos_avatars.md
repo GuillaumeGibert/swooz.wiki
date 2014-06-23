@@ -1,4 +1,3 @@
-
 ### Avatar creation module
 
 This program used kinect/xtion data for creating a mesh of the user's face.
