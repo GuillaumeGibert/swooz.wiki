@@ -1,9 +1,7 @@
-
 Build:
 ------
 
-SWoOZ platform uses batch scripts for building the modules on Windows, see the [scripts readme](https://github.com/GuillaumeGibert/swooz/blob/master/scripts/README_SCRIPTS.md).
-
+SWoOZ platform uses perl scripts for building the modules on Windows, see the [scripts readme](https://github.com/GuillaumeGibert/swooz/blob/master/scripts/README_SCRIPTS.md).
 
 Modules:
 --------
