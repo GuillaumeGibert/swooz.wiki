@@ -22,7 +22,7 @@ Modules:
  * [Avatar](https://github.com/GuillaumeGibert/swooz/wiki/avatar)
     * [Creation] (https://github.com/GuillaumeGibert/swooz/wiki/avatar#creation)
     * [Morphing] (https://github.com/GuillaumeGibert/swooz/wiki/avatar#morphing)
- * audio
+ * [Feedback]()
 
 MISC:
 -----
