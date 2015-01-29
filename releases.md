@@ -1,4 +1,4 @@
-SWoOZ  : [v 1.0](https://mega.co.nz/#!LVdBDCAZ!2rPq9UuKNuEjIULKMytegzuEVeueBup-Uw7FIQA5Chw)
+[SWoOZ v1.0](https://mega.co.nz/#!LVdBDCAZ!2rPq9UuKNuEjIULKMytegzuEVeueBup-Uw7FIQA5Chw)
 
 ### SW_Avatars
 * Avatar creation
