@@ -22,8 +22,3 @@ Demo video :
 
 [![Demo](http://img.youtube.com/vi/VUOovELxg4c/0.jpg)]https://www.youtube.com/watch?v=VUOovELxg4c&feature=youtu.be)
 
-
-
-
-
-https://www.youtube.com/watch?v=VUOovELxg4c&feature=youtu.be
