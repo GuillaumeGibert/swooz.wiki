@@ -14,11 +14,11 @@ This program can morph a template mesh for making him fit a target mesh.
 
 Demo video :
 
-[![Demo](http://img.youtube.com/vi/PtgPdAJb6gI/0.jpg)]https://www.youtube.com/watch?v=PtgPdAJb6gI&feature=youtu.be)
+[![Demo](http://img.youtube.com/vi/PtgPdAJb6gI/0.jpg)](https://www.youtube.com/watch?v=PtgPdAJb6gI&feature=youtu.be)
 
 ### Animation viewer module
 
 Demo video :
 
-[![Demo](http://img.youtube.com/vi/VUOovELxg4c/0.jpg)]https://www.youtube.com/watch?v=VUOovELxg4c&feature=youtu.be)
+[![Demo](http://img.youtube.com/vi/VUOovELxg4c/0.jpg)](https://www.youtube.com/watch?v=VUOovELxg4c&feature=youtu.be)
 
