@@ -4,7 +4,7 @@ This program used kinect/xtion data for creating a mesh of the user's face.
 
 Demo video :
 
-[![Demo](http://img.youtube.com/vi/fb8c3gWcIrU/0.jpg)](https://www.youtube.com/watch?v=fb8c3gWcIrU)
+[![Demo](http://img.youtube.com/vi/sA8i7f6BFi8/0.jpg)](https://www.youtube.com/watch?v=sA8i7f6BFi8&feature=youtu.be)
 
 Somes results : [avatars](https://sketchfab.com/akado/recent)
 
@@ -14,4 +14,4 @@ This program can morph a template mesh for making him fit a target mesh.
 
 Demo video :
 
-[![Demo](http://img.youtube.com/vi/2btLk51Db9s/0.jpg)](https://www.youtube.com/watch?v=2btLk51Db9s)
+[![Demo](http://img.youtube.com/vi/PtgPdAJb6gI/0.jpg)]https://www.youtube.com/watch?v=PtgPdAJb6gI&feature=youtu.be)
