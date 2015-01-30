@@ -24,10 +24,3 @@ Modules:
     * [Morphing] (https://github.com/GuillaumeGibert/swooz/wiki/avatar#morphing)
  * [Feedback]()
 
-MISC:
------
- * [TUTOS](https://github.com/GuillaumeGibert/swooz/wiki/tutorials)
-    * [Retrieve webcam flux with VLC] (https://github.com/GuillaumeGibert/swooz/wiki/tutorials#Retrieve webcam flux with VLC)
-
-
-
